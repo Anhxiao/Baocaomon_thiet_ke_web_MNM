@@ -1,0 +1,29 @@
+﻿# Dependencies
+/backend/vendor/
+/frontend/node_modules/
+
+# Environment
+/backend/.env
+/frontend/.env
+/frontend/.env.local
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# CodeIgniter
+/backend/writable/cache/*
+!/backend/writable/cache/.gitkeep
+/backend/writable/logs/*
+!/backend/writable/logs/.gitkeep
+/backend/writable/session/*
+!/backend/writable/session/.gitkeep
+/backend/writable/uploads/*
+!/backend/writable/uploads/.gitkeep
